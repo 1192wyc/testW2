@@ -10,7 +10,7 @@ from langchain_core.tools import tool
 
 # ========= 配置 =========
 BASE_URL = "https://api.deepseek.com"
-MODEL_NAME = "deepseek-chat"
+MODEL_NAME = "deepseek-v4-pro"
 PROJECT_ROOT = Path(r"D:\GolangProjects\src\testW2").resolve()
 MAX_ROUND = 8
 ALLOWED = {"math.go", "math_test.go", "go.mod"}
