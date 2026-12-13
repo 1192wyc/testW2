@@ -20,7 +20,7 @@ load_dotenv()
 llm = ChatOpenAI(
     model=MODEL_NAME,
     base_url=BASE_URL,
-    api_key=os.getenv("DEEPSEEK_API_KEY")
+    api_key=os.getenv("API_KEY")
 )
 
 # ========= Git 工具（B1 优化版） =========
