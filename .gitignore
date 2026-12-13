@@ -1,0 +1,32 @@
+# Go
+/bin/
+/vendor/
+*.exe
+*.out
+*.test
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# log & temp
+*.log
+tmp/
+temp/
+
+agent/.env
+agent/__pycache__/
+agent/.venv/
